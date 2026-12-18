@@ -1,0 +1,91 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme inline {
+  --color-canvas: #F4F1EC;
+  --color-surface: #FAF8F5;
+  --color-surface-alt: #EFEBE4;
+  --color-brand-maroon: #6E1D2B;
+  --color-brand-maroon-dark: #52131E;
+  --color-accent-gold: #E8B13C;
+  --color-text-primary: #231A1C;
+  --color-text-secondary: #665A5C;
+  --color-border-subtle: #E4DDD5;
+  --color-status-success: #2E7D5B;
+  --color-status-error: #C0392B;
+  --color-seat-locked: #C9C2BA;
+
+  --font-sans: var(--font-plus-jakarta-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background-color: #F4F1EC;
+  color: #231A1C;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Signature Maroon Pinstripe Motif (UI/UX Design Brief) */
+.bg-maroon-pinstripe {
+  background-color: #6E1D2B;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(250, 248, 245, 0.07) 0px,
+    rgba(250, 248, 245, 0.07) 1px,
+    transparent 1px,
+    transparent 14px
+  );
+}
+
+.bg-maroon-dark-pinstripe {
+  background-color: #52131E;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(250, 248, 245, 0.07) 0px,
+    rgba(250, 248, 245, 0.07) 1px,
+    transparent 1px,
+    transparent 14px
+  );
+}
+
+/* Accessible focus ring (WCAG 2.1 AA, R-32) */
+:focus-visible {
+  outline: 2px solid #6E1D2B;
+  outline-offset: 2px;
+}
+
+/* Subtle warm surface elevation */
+.shadow-warm-sm {
+  box-shadow: 0 2px 10px -2px rgba(35, 26, 28, 0.06);
+}
+
+.shadow-warm-md {
+  box-shadow: 0 10px 30px -10px rgba(35, 26, 28, 0.12);
+}
+
+/* Theme Leaflet map chrome to Ticketiki Soft Ivory & Maroon (no pure white) */
+.leaflet-container {
+  background-color: #EFEBE4;
+  font-family: var(--font-sans);
+}
+
+.leaflet-bar a,
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip,
+.leaflet-control-attribution {
+  background-color: #FAF8F5 !important;
+  color: #231A1C !important;
+  border-color: #E4DDD5 !important;
+}
+
+.leaflet-bar a:hover {
+  background-color: #EFEBE4 !important;
+  color: #6E1D2B !important;
+}

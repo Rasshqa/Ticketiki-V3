@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <pattern id="p-theater" width="14" height="14" patternTransform="rotate(-45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#FAF8F5" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#6E1D2B"/>
+  <rect width="800" height="500" fill="url(#p-theater)"/>
+  <path d="M460 0 Q550 220 460 500 L800 500 L800 0 Z" fill="#52131E"/>
+  <rect x="520" y="100" width="210" height="300" rx="18" fill="none" stroke="#E8B13C" stroke-width="2.5"/>
+  <rect x="548" y="130" width="154" height="240" rx="12" fill="none" stroke="#FAF8F5" stroke-opacity="0.4" stroke-width="1.5"/>
+  <rect x="60" y="64" width="160" height="32" rx="16" fill="#FAF8F5"/>
+  <text x="140" y="85" font-family="sans-serif" font-size="13" font-weight="700" fill="#6E1D2B" text-anchor="middle">PERFORMING ARTS</text>
+  <text x="60" y="210" font-family="sans-serif" font-size="42" font-weight="700" fill="#FAF8F5">Panggung</text>
+  <text x="60" y="262" font-family="sans-serif" font-size="42" font-weight="700" fill="#FAF8F5">Teater &amp; Tari</text>
+  <text x="60" y="312" font-family="sans-serif" font-size="18" fill="#FAF8F5" fill-opacity="0.82">Numbered Theater Seating</text>
+</svg>

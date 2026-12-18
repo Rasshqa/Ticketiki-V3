@@ -1,0 +1,9 @@
+{
+  "name": "Ticketiki Event & Gate Scanner",
+  "short_name": "Ticketiki",
+  "start_url": "/scanner",
+  "display": "standalone",
+  "background_color": "#F4F1EC",
+  "theme_color": "#6E1D2B",
+  "description": "Platform event ticketing multi-tenant dan Web QR Scanner panitia."
+}

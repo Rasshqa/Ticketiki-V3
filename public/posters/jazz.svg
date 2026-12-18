@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <pattern id="p-jazz" width="14" height="14" patternTransform="rotate(-45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#FAF8F5" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#231A1C"/>
+  <rect width="800" height="500" fill="url(#p-jazz)"/>
+  <circle cx="620" cy="250" r="155" fill="#6E1D2B"/>
+  <circle cx="620" cy="250" r="105" fill="none" stroke="#E8B13C" stroke-width="3" stroke-dasharray="10 8"/>
+  <circle cx="620" cy="250" r="36" fill="#FAF8F5"/>
+  <rect x="60" y="64" width="150" height="32" rx="16" fill="#E8B13C"/>
+  <text x="135" y="85" font-family="sans-serif" font-size="13" font-weight="700" fill="#231A1C" text-anchor="middle">JAZZ &amp; ACOUSTIC</text>
+  <text x="60" y="210" font-family="sans-serif" font-size="42" font-weight="700" fill="#FAF8F5">Live Sessions</text>
+  <text x="60" y="262" font-family="sans-serif" font-size="42" font-weight="700" fill="#E8B13C">Midnight Stage</text>
+  <text x="60" y="312" font-family="sans-serif" font-size="18" fill="#FAF8F5" fill-opacity="0.8">Intimate Acoustic &amp; Brass Showcase</text>
+</svg>

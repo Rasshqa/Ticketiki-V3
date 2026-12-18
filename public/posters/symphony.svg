@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <pattern id="pinstripe1" width="14" height="14" patternTransform="rotate(-45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#FAF8F5" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#6E1D2B"/>
+  <rect width="800" height="500" fill="url(#pinstripe1)"/>
+  <circle cx="620" cy="140" r="170" fill="#52131E" opacity="0.7"/>
+  <circle cx="620" cy="140" r="110" fill="none" stroke="#E8B13C" stroke-width="2" stroke-opacity="0.5"/>
+  <circle cx="620" cy="140" r="65" fill="none" stroke="#FAF8F5" stroke-width="1.5" stroke-opacity="0.35"/>
+  <path d="M80 390 Q240 270 400 340 T720 290" fill="none" stroke="#E8B13C" stroke-width="3" stroke-opacity="0.75"/>
+  <path d="M80 415 Q240 295 400 365 T720 315" fill="none" stroke="#FAF8F5" stroke-width="1.5" stroke-opacity="0.3"/>
+  <rect x="64" y="64" width="148" height="32" rx="16" fill="#E8B13C"/>
+  <text x="138" y="85" font-family="sans-serif" font-size="13" font-weight="700" fill="#231A1C" text-anchor="middle">SYMPHONY HALL</text>
+  <text x="64" y="185" font-family="sans-serif" font-size="44" font-weight="700" fill="#FAF8F5">Nusantara</text>
+  <text x="64" y="238" font-family="sans-serif" font-size="44" font-weight="700" fill="#FAF8F5">Philharmonic Night</text>
+  <text x="64" y="286" font-family="sans-serif" font-size="18" fill="#FAF8F5" fill-opacity="0.82">Grid &amp; Numbered Hall Seating  ·  Jakarta</text>
+</svg>
