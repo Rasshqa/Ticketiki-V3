@@ -133,12 +133,13 @@ function AuthFormContent() {
         <div className="bg-maroon-pinstripe px-6 py-5 text-surface">
           <h1 className="text-xl font-bold">
             {tab === "login"
-              ? "Masuk ke Akun Ticketiki"
-              : "Daftar Akun Baru"}
+              ? "Masuk ke Ticketiki"
+              : "Buat Akun Baru"}
           </h1>
           <p className="mt-1 text-xs text-surface/85">
-            Akses E-Ticket, Organizer Studio, Web Scanner Panitia, atau Panel
-            Admin.
+            {tab === "login"
+              ? "Lanjutkan ke tiket dan event Anda."
+              : "Mulai pesan tiket atau buat event pertama Anda."}
           </p>
         </div>
 

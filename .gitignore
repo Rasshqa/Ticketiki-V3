@@ -1,6 +1,7 @@
 node_modules/
 .next/
 .next-e2e/
+.next-report/
 out/
 .env
 .env.local
@@ -9,3 +10,5 @@ out/
 next-env.d.ts
 playwright-report/
 test-results/
+Laporan_Aplikasi_*.docx
+*.docx

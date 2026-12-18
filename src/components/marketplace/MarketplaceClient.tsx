@@ -210,11 +210,10 @@ export function MarketplaceClient({
         ) : null}
 
         <h1 className="max-w-2xl text-2xl font-bold leading-tight tracking-[-0.02em] text-surface sm:text-4xl lg:text-[42px]">
-          Discover & Book Unforgettable Events with Custom Seating
+          Discover & Book Unforgettable Events
         </h1>
-        <p className="mt-2.5 max-w-xl text-sm text-surface/85 sm:text-base">
-          Pilih kursi bernomor di denah interaktif, pesan tiket konser dan
-          konferensi tanpa bentrok, dan terima E-Ticket QR terenkripsi seketika.
+        <p className="mt-2 max-w-lg text-sm text-surface/85 sm:text-base">
+          Temukan konser, festival, dan seminar. Pilih kursi favoritmu langsung.
         </p>
 
         {/* Floating Search Widget */}

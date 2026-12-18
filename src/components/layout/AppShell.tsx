@@ -146,11 +146,10 @@ export function AppShell({ user, children }: AppShellProps) {
         {/* Maroon Pinstripe Promo Widget Card (UI/UX Design Brief) */}
         <div className="bg-maroon-pinstripe rounded-2xl p-4 text-surface">
           <p className="text-sm font-semibold leading-snug">
-            Host Your Own Event with Custom Page & Seating
+            Host Your Own Event
           </p>
-          <p className="mt-1.5 text-xs leading-relaxed text-surface/85">
-            Bangun halaman event, atur denah kursi 3 mode, dan kelola panitia
-            gate dengan audit log real-time.
+          <p className="mt-1 text-xs leading-relaxed text-surface/85">
+            Custom page, seating map, dan manajemen gate dalam satu tempat.
           </p>
           <Link
             href={user?.organizerName ? "/organizer" : "/auth?tab=register&role=organizer"}
